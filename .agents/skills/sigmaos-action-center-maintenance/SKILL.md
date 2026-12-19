@@ -1,6 +1,6 @@
 ---
 name: sigmaos-action-center-maintenance
-description: Maintain SigmaOS-action-center (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-action-center (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-action-center Maintenance & Parity Skill
