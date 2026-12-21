@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-action-center
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)
 - **Implementation:** Rust crate — 2 source file(s), ~318 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: regenerate agent skills and rules from canonical generator (2026-12-20)
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
