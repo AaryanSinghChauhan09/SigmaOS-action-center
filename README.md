@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-notifications`
+
+Generated scaffold stub (Registry placeholder); working implementation already exists in SigmaOS-notifications. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
