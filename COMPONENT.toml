@@ -7,7 +7,7 @@ description = "Scaffold stub Consolidated into SigmaOS-notifications (stub remov
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-action-center"]
 depends_on = []
 
 [maturity]
