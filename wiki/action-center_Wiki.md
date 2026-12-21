@@ -4,7 +4,7 @@ Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-action-center`
 - **Maturity:** Implemented
 - **Language:** rust
 
