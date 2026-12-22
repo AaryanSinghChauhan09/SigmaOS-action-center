@@ -3,7 +3,7 @@ name = "sigmaos_action_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS action-center component SigmaOS-native component"
+description = "Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)"
 
 [lib]
 name = "sigmaos_action_center"
