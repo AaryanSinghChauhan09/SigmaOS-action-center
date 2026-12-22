@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08).
+- **Description:** Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-action-center` · Version `0.1.0` · Kind `desktop_app` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
