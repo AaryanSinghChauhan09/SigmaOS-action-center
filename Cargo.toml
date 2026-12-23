@@ -3,6 +3,7 @@ name = "sigmaos_action_center"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-action-center"
 description = "Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)"
 
 [lib]
